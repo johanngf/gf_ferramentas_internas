@@ -3,7 +3,7 @@
 Portal estático em HTML, CSS e JavaScript puro, sem dependências de execução, backend, banco de dados ou processo de build. A entrada central oferece acesso a duas funcionalidades independentes:
 
 - **Assinaturas de e-mail:** gerador existente em `assinaturas/index.html`.
-- **Governança Documental:** apresentação e download oficial do plugin v0.2.2, com a Skill `governanca-documental-institucional` v1.1.1 incorporada, em `/governanca/`.
+- **Governança Documental:** orientações sobre o plugin v0.3.0 e a Skill v1.2.0, aprovados para distribuição interna controlada, em `/governanca/`.
 
 ## Gerador de assinaturas
 
@@ -44,7 +44,7 @@ assinaturas/
   assinaturas.css               Estilos específicos do gerador
   assinaturas.js                Máscaras, validações, cópia e exportação
 governanca/
-  index.html                    Apresentação e download versionado do plugin
+  index.html                    Apresentação e instalação do plugin
   governanca.css                Composição específica da página
 shared/
   base.css                      Identidade visual e elementos comuns às três páginas
@@ -115,24 +115,35 @@ Na implantação dessas ferramentas, `npm run check` passou sem erros. Uma verif
 
 A hospedagem efetiva é GitHub Pages, com origem na raiz de `master`, conforme a configuração verificada na seção de implantação. A navegação em diretórios (`/assinaturas/` e `/governanca/`) é relativa à raiz publicada do repositório. Esta revisão permanece em branch local própria e não altera a publicação nem a configuração de hospedagem.
 
-### Distribuição atual — Plugin v0.2.2 / Skill v1.1.1
+### Atualização em revisão — Plugin v0.3.0 / Skill v1.2.0
 
-A página `/governanca/` aponta diretamente ao **ZIP original do plugin**, hospedado no repositório `johanngf/plugin_governanca_documental`. Não há cópia do pacote no portal, API intermediária, script de download nem ZIP derivado.
+A versão estável foi aprovada em 30/11/2026 para distribuição interna controlada. A ativação e a publicação desta atualização dependem de autorização explícita. Solicite o ZIP ao responsável pela Governança Documental. O portal apresenta as versões, as funcionalidades e as instruções de instalação. Quando houver um canal de distribuição interna com controle de acesso, seu endereço poderá ser acrescentado ao bloco Pacote e documentação da página de Governança.
 
-- [Release oficial v0.2.2](https://github.com/johanngf/plugin_governanca_documental/releases/tag/v0.2.2), pública, estável e confirmada como Latest no GitHub em 23/11/2026. Essa marcação não comprova publicação no Diretório de Plugins do ChatGPT.
-- [Instalável exato e versionado](https://github.com/johanngf/plugin_governanca_documental/releases/download/v0.2.2/Governanca_Documental_Plugin_Importavel_v0.2.2_ESTAVEL.zip): `Governanca_Documental_Plugin_Importavel_v0.2.2_ESTAVEL.zip`, **313.955 bytes**.
+- Pacote aprovado `Governanca_Documental_Plugin_Importavel_v0.3.0_ESTAVEL.zip`, com 398.476 bytes e SHA-256 `d8b4811e733b8f45e0ac9acd5736d4beffa7d412c4d25d5b0eeae8976e9af8f2`.
+- Após a ativação, os quatro DOCX canônicos são Qualidade 1.4, Padronização 3.6, Contrato Operacional 0.9 e Modelo Formal 0.6. O portal e as transcrições Markdown são referências complementares. A Diretriz geral do Projeto v1.5 e as instruções vigentes continuam aplicáveis.
+- Após receber o ZIP do responsável pela Governança Documental, substitua a instalação anterior e confira a Skill 1.2.0 e as quatro fontes. A seleção do plugin deve ser explícita. Preserve a RC.9 no canal interno para rastreabilidade e rollback.
+- A Skill contempla A4 retrato, paisagem e orientação mista com checkpoint, papéis semânticos, formatação efetiva, glossário e matriz condicionais, legendas e referências cruzadas. O gerador opcional de diagramas oferece oito classes e requer Python, Pillow e fontes locais adequadas.
+- A auditoria OOXML e de figuras é parcial. Nas notas da release, o gate portátil consta como `passed_partial_scope`, com `institutional_release: not_authorized`. Confirme o acesso a arquivos, a execução dos scripts e as evidências no próprio host. A atualização de TOC, SEQ e REF no Word e no Word para Web segue sem demonstração nesta release. H-07 foi excluído.
+- Para reverter após uma eventual publicação, reverta o commit da atualização do portal no fluxo normal de revisão. Para voltar à candidata no ambiente interno, reinstale a RC.9 preservada e confira suas versões e fontes.
+
+### Histórico — distribuição do Plugin v0.2.2 / Skill v1.1.1
+
+Na versão anterior, a página `/governanca/` apontava diretamente ao **ZIP original do plugin**, hospedado no repositório `johanngf/plugin_governanca_documental`. Não há cópia do pacote no portal, API intermediária, script de download nem ZIP derivado.
+
+- Release oficial v0.2.2, pública, estável e confirmada como Latest no GitHub em 23/11/2026. Essa marcação não comprova publicação no Diretório de Plugins do ChatGPT.
+- Instalável exato e versionado: `Governanca_Documental_Plugin_Importavel_v0.2.2_ESTAVEL.zip`, **313.955 bytes**.
 - SHA-256: `dc5fab000eb67e8a0efcabc6681ea80e73fe3c845b394793f703ac7fc2ac4b4c`.
 - Commit da tag anotada `v0.2.2`: `b93245ae1a8667d451d64436103e8be3b1120bd1`.
-- [CI do commit aprovado](https://github.com/johanngf/plugin_governanca_documental/actions/runs/44599404522): concluído com sucesso, com evidência histórica de 59 testes aprovados, 1 ignorado e nenhuma falha. Esta atualização do portal não reexecuta a suíte do plugin.
-- [Documentação versionada](https://github.com/johanngf/plugin_governanca_documental/blob/v0.2.2/README.md). Os arquivos automáticos Source code (zip/tar.gz) não substituem o instalável acima; o botão não usa `/releases/latest` nem URL transitória.
+- CI do commit aprovado: concluído com sucesso, com evidência histórica de 59 testes aprovados, 1 ignorado e nenhuma falha. Esta atualização do portal não reexecuta a suíte do plugin.
+- Documentação versionada. Os arquivos automáticos Source code (zip/tar.gz) não substituem o instalável acima; o botão não usa `/releases/latest` nem URL transitória.
 
 O ZIP contém 31 arquivos sob `governanca-documental-plugin/`, incluindo os manifestos `plugin.json` e `.codex-plugin/plugin.json`, a Skill 1.1.1 e seus recursos. Os quatro DOCX canônicos são Contrato Operacional 0.8, Padronização Documental 3.5, Qualidade e Construção de Conteúdo 1.3 e Modelo Formal do Workflow 0.5. Markdown é consulta auxiliar; a Skill aplica as normas e não é uma quinta norma. O portal é referência complementar e não é necessário para executar o plugin.
 
-### Instalação, atualização e limites
+### Histórico — instalação, atualização e limites da v0.2.2
 
 A [documentação oficial de plugins do ChatGPT](https://help.openai.com/pt-br/articles/20001256-plugins-in-chatgpt), consultada em 23/11/2026, descreve upload pelo Console de administração para proprietários/administradores habilitados. O portal usa esse procedimento condicionado à disponibilidade. A [documentação de Skills](https://help.openai.com/pt-br/articles/20001066-skills-in-chatgpt) descreve outro fluxo, para Skill isolada; ele não é apresentado como instalação deste plugin.
 
-O responsável informou em 24/11/2026 que testou o plugin no Claude com sucesso. O portal orienta usar o mesmo ZIP oficial v0.2.2 no ChatGPT e no Claude. O Codex não realizou teste independente de instalação ou execução nessas plataformas nesta correção. A disponibilidade depende da conta, do workspace, das permissões e da plataforma.
+O responsável informou em 24/11/2026 que testou o plugin no Claude com sucesso. A orientação da época indicava o mesmo ZIP oficial v0.2.2 no ChatGPT e no Claude. O Codex não realizou teste independente de instalação ou execução nessas plataformas nesta correção. A disponibilidade depende da conta, do workspace, das permissões e da plataforma.
 
 O acordeão do ChatGPT começa aberto e o do Claude começa fechado. Para atualizar, recomendamos desinstalar ou remover a versão anterior do plugin e repetir o processo normal de instalação com o ZIP atual.
 
@@ -140,7 +151,7 @@ A auditoria OOXML é parcial; a execução portátil depende de leitura íntegra
 
 ### Abertura dos links do portal
 
-Os links externos das três páginas, incluindo o botão de download, usam `target="_blank"` e `rel="noopener noreferrer"`. O navegador pode iniciar o download diretamente. Os links entre páginas do portal, o link de salto para o conteúdo e outros fragmentos da mesma página permanecem na aba atual. Os links da assinatura gerada, inclusive os da prévia, seguem o comportamento do gerador e de seus formatos de cópia e exportação.
+Os links externos das três páginas, incluindo links de download quando disponíveis, usam `target="_blank"` e `rel="noopener noreferrer"`. O navegador pode iniciar o download diretamente. Os links entre páginas do portal, o link de salto para o conteúdo e outros fragmentos da mesma página permanecem na aba atual. Os links da assinatura gerada, inclusive os da prévia, seguem o comportamento do gerador e de seus formatos de cópia e exportação.
 
 ### Histórico — validação da atualização do portal para v0.2.2
 
@@ -160,7 +171,7 @@ O script temporário e as evidências estão em `/tmp/gf-governanca-plugin-v022-
 python3 /tmp/gf-governanca-plugin-v022-review-wmi4ijoi/validate_browser.py --repo "$PWD" --output /tmp/gf-governanca-plugin-v022-review-wmi4ijoi
 ```
 
-Não houve teste com leitor de tela, outros navegadores, importação do plugin ou nova homologação institucional. No gerador de assinaturas foi verificada somente a navegação e a inicialização; os fluxos de cópia/exportação não foram reexecutados. Seus arquivos, assets, a base compartilhada, o cartão de Assinaturas e o lockfile permaneceram inalterados. Na data daquela validação, a atualização ainda estava local. A atualização para o plugin 0.2.2 foi publicada posteriormente em `master` no commit `a370a9a2f7c8d7d189d6de3ded24a2711105a40c`. A correção dos hyperlinks e da orientação do Claude está em revisão local.
+Não houve teste com leitor de tela, outros navegadores, importação do plugin ou nova homologação institucional. No gerador de assinaturas foi verificada somente a navegação e a inicialização; os fluxos de cópia/exportação não foram reexecutados. Seus arquivos, assets, a base compartilhada, o cartão de Assinaturas e o lockfile permaneceram inalterados. Na data daquela validação, a atualização ainda estava local. A atualização para o plugin 0.2.2 foi publicada posteriormente em `master` no commit `a370a9a2f7c8d7d189d6de3ded24a2711105a40c`. A correção dos hyperlinks e da orientação do Claude foi registrada no commit `286f0d6`.
 
 O download anônimo real do asset foi realizado com Python/urllib, seguindo redirecionamentos; os bytes recebidos tinham exatamente **313955 bytes** e SHA-256 esperado. Não se trata apenas de conferência de metadados. O arquivo e as evidências locais ficam em `/tmp/gf-governanca-plugin-v022-review-wmi4ijoi/`, fora do repositório publicado. Para reconferir o arquivo já baixado nesta sessão:
 
@@ -171,9 +182,9 @@ sha256sum /tmp/gf-governanca-plugin-v022-review-wmi4ijoi/Governanca_Documental_P
 
 ### Histórico — Skill independente v1.0.0
 
-A [release v1.0.0](https://github.com/johanngf/plugin_governanca_documental/releases/tag/v1.0.0) e seu asset `governanca-documental-institucional-v1.0.0.zip` permanecem preservados. Tamanho histórico: 248.808 bytes; SHA-256 `68c408e8c8b5af7da1198856ffc4736d8df4e1f442b4177930f4a1918cd0c085`; commit `589a2970b9dab38859a00bb9eff3810881eafde6`. Eles não representam a distribuição corrente do plugin.
+A release v1.0.0 e seu asset `governanca-documental-institucional-v1.0.0.zip` permanecem preservados. Tamanho histórico: 248.808 bytes; SHA-256 `68c408e8c8b5af7da1198856ffc4736d8df4e1f442b4177930f4a1918cd0c085`; commit `589a2970b9dab38859a00bb9eff3810881eafde6`. Eles não representam a distribuição corrente do plugin.
 
-Os cenários [H00–H07 e suas ressalvas](https://github.com/johanngf/plugin_governanca_documental/blob/v1.0.0/tests/HOMOLOGACAO.md) se referem à Skill independente e ao ambiente então testado. O fluxo antigo de upload de Skill e a análise estática de compatibilidade com Claude não comprovam a interface, aceitação ou instalação atual do plugin 0.2.2. Nenhuma adaptação ou reempacotamento foi realizado para o portal.
+Os cenários H00–H07 e suas ressalvas se referem à Skill independente e ao ambiente então testado. O fluxo antigo de upload de Skill e a análise estática de compatibilidade com Claude não comprovam a interface, aceitação ou instalação atual do plugin 0.2.2. Nenhuma adaptação ou reempacotamento foi realizado para o portal.
 
 Os registros abaixo preservam as verificações anteriores. Na revisão histórica dos acordeões foi usada a branch `feat/revisao-governanca-acordeoes`, com foco desktop; as afirmações e contagens seguintes pertencem àquela etapa, não a uma nova homologação do plugin.
 
