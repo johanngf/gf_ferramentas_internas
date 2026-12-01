@@ -3,7 +3,7 @@
 Portal estático em HTML, CSS e JavaScript puro, sem dependências de execução, backend, banco de dados ou processo de build. A entrada central oferece acesso a duas funcionalidades independentes:
 
 - **Assinaturas de e-mail:** gerador existente em `assinaturas/index.html`.
-- **Governança Documental:** orientações sobre o plugin v0.3.0 e a Skill v1.2.0, aprovados para distribuição interna controlada, em `/governanca/`.
+- **Governança Documental:** download oficial do plugin v0.3.0 com a Skill v1.2.0 e orientações de instalação e uso em `/governanca/`.
 
 ## Gerador de assinaturas
 
@@ -26,8 +26,7 @@ Configuração real reconsultada pela API do GitHub Pages em **23/11/2026**:
 
 - Origem de publicação: branch **`master`**, diretório **`/` (raiz)**.
 - Publicação a partir de branch (`build_type: legacy`); não há workflow adicional de deploy criado neste projeto.
-- HTTPS habilitado, sem domínio personalizado; estado `built`. Último build publicado: commit `30a06bda7cdde2a2a9447f43b40523c9b5b2559c`.
-- Página inicial e `/governanca/` responderam HTTP 200 na URL atual; o site publicado ainda representa a versão anterior, pois esta atualização permanece local.
+- HTTPS habilitado, sem domínio personalizado. O [deploy de 30/11/2026](https://github.com/johanngf/gf_ferramentas_internas/actions/runs/46429088941) foi aprovado para o commit `897565cc35a70cdaca937e7464c9e65209dcc8fd`. A atualização do botão de download segue em revisão local.
 
 O site utiliza HTML, CSS e JavaScript estáticos, sem processo de build da aplicação. O arquivo `.nojekyll` é preservado para servir o conteúdo sem processamento Jekyll. Node e npm são utilizados somente nas ferramentas locais de lint e formatação.
 
@@ -115,16 +114,18 @@ Na implantação dessas ferramentas, `npm run check` passou sem erros. Uma verif
 
 A hospedagem efetiva é GitHub Pages, com origem na raiz de `master`, conforme a configuração verificada na seção de implantação. A navegação em diretórios (`/assinaturas/` e `/governanca/`) é relativa à raiz publicada do repositório. Esta revisão permanece em branch local própria e não altera a publicação nem a configuração de hospedagem.
 
-### Atualização em revisão — Plugin v0.3.0 / Skill v1.2.0
+### Distribuição atual — Plugin v0.3.0 / Skill v1.2.0
 
-A versão estável foi aprovada em 30/11/2026 para distribuição interna controlada. A ativação e a publicação desta atualização dependem de autorização explícita. Solicite o ZIP ao responsável pela Governança Documental. O portal apresenta as versões, as funcionalidades e as instruções de instalação. Quando houver um canal de distribuição interna com controle de acesso, seu endereço poderá ser acrescentado ao bloco Pacote e documentação da página de Governança.
+A versão estável foi publicada em 30/11/2026 como release pública e imutável. A revisão do portal aponta diretamente para o ZIP original autorizado para distribuição pública. O uso permanece institucional, com direitos reservados.
 
-- Pacote aprovado `Governanca_Documental_Plugin_Importavel_v0.3.0_ESTAVEL.zip`, com 398.476 bytes e SHA-256 `d8b4811e733b8f45e0ac9acd5736d4beffa7d412c4d25d5b0eeae8976e9af8f2`.
-- Após a ativação, os quatro DOCX canônicos são Qualidade 1.4, Padronização 3.6, Contrato Operacional 0.9 e Modelo Formal 0.6. O portal e as transcrições Markdown são referências complementares. A Diretriz geral do Projeto v1.5 e as instruções vigentes continuam aplicáveis.
-- Após receber o ZIP do responsável pela Governança Documental, substitua a instalação anterior e confira a Skill 1.2.0 e as quatro fontes. A seleção do plugin deve ser explícita. Preserve a RC.9 no canal interno para rastreabilidade e rollback.
+- [Release oficial](https://github.com/johanngf/plugin_governanca_documental/releases/tag/v0.3.0), [download do ZIP original](https://github.com/johanngf/plugin_governanca_documental/releases/download/v0.3.0/Governanca_Documental_Plugin_Importavel_v0.3.0_ESTAVEL.zip), [documentação corrente](https://github.com/johanngf/plugin_governanca_documental#readme) e [referência versionada](https://github.com/johanngf/plugin_governanca_documental/blob/v0.3.0/README.md).
+- Pacote `Governanca_Documental_Plugin_Importavel_v0.3.0_ESTAVEL.zip`, com 398.476 bytes e SHA-256 `d8b4811e733b8f45e0ac9acd5736d4beffa7d412c4d25d5b0eeae8976e9af8f2`. O [inventário versionado](https://github.com/johanngf/plugin_governanca_documental/blob/v0.3.0/tests/source_0.3.0.json) registra os 41 arquivos.
+- A tag anotada `v0.3.0` aponta para o commit `e4f54dd586cb6062590c2ae30e84fabbba58867e`. O [CI pós-merge](https://github.com/johanngf/plugin_governanca_documental/actions/runs/46441187138) aprovou os quatro verificadores e os 11 testes complementares. Na suíte da Skill, 139 testes passaram e um foi ignorado por ausência de amostra externa.
+- Os quatro DOCX canônicos são Qualidade e Construção de Conteúdo 1.4, Padronização Documental 3.6, Contrato Operacional 0.9 e Modelo Formal do Workflow 0.6. O portal e as transcrições Markdown são referências complementares. A Diretriz geral do Projeto v1.5 e as instruções vigentes continuam aplicáveis.
+- Remova a versão anterior, instale o ZIP oficial, confira a Skill 1.2.0 e as quatro fontes e invoque o plugin explicitamente. O teste informado em 24/11/2026 no Claude se refere à v0.2.2. Esta revisão não realizou novos testes de importação ou ativação da v0.3.0.
 - A Skill contempla A4 retrato, paisagem e orientação mista com checkpoint, papéis semânticos, formatação efetiva, glossário e matriz condicionais, legendas e referências cruzadas. O gerador opcional de diagramas oferece oito classes e requer Python, Pillow e fontes locais adequadas.
-- A auditoria OOXML e de figuras é parcial. Nas notas da release, o gate portátil consta como `passed_partial_scope`, com `institutional_release: not_authorized`. Confirme o acesso a arquivos, a execução dos scripts e as evidências no próprio host. A atualização de TOC, SEQ e REF no Word e no Word para Web segue sem demonstração nesta release. H-07 foi excluído.
-- Para reverter após uma eventual publicação, reverta o commit da atualização do portal no fluxo normal de revisão. Para voltar à candidata no ambiente interno, reinstale a RC.9 preservada e confira suas versões e fontes.
+- As auditorias OOXML e de figuras são parciais. O gate portátil registrou `passed_partial_scope` e `institutional_release: not_authorized` para a liberação documental institucional. A execução depende de leitura, escrita e acesso aos bytes do DOCX no host, além de Python para executar os scripts e lxml para o reparador. A atualização de TOC, SEQ e REF no Word e no Word para Web segue sem demonstração nesta versão. H-07 ficou fora do escopo.
+- Para reverter a atualização após o deploy, reverta o commit correspondente do portal pelo fluxo normal de revisão. As [releases históricas](https://github.com/johanngf/plugin_governanca_documental/releases) permanecem disponíveis. A RC.9 permanece no canal interno de rastreabilidade, sem asset público.
 
 ### Histórico — distribuição do Plugin v0.2.2 / Skill v1.1.1
 
@@ -286,7 +287,7 @@ Fonte oficial: https://support.microsoft.com/pt-br/outlook/mail/dark-mode-in-out
 
 ### Histórico — revisão editorial enxuta
 
-A revisão manteve o template original, remeteu os detalhes normativos à release e orientou invocar o plugin explicitamente na conversa. A recomendação de atualização vigente está na seção Instalação, atualização e limites.
+A revisão manteve o template original, remeteu os detalhes normativos à release e orientou invocar o plugin explicitamente na conversa. A recomendação de atualização vigente está na seção de distribuição atual.
 
 ### Histórico — revisão v3 do Claude
 
