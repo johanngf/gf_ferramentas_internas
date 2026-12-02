@@ -3,7 +3,7 @@
 Portal estático em HTML, CSS e JavaScript puro, sem dependências de execução, backend, banco de dados ou processo de build. A entrada central oferece acesso a duas funcionalidades independentes:
 
 - **Assinaturas de e-mail:** gerador existente em `assinaturas/index.html`.
-- **Governança Documental:** download oficial do plugin v0.3.0 com a Skill v1.2.0 e orientações de instalação e uso em `/governanca/`.
+- **Governança Documental:** distribuição do plugin v0.4.4 com a Skill v1.3.4 e orientações de instalação e uso em `/governanca/`.
 
 ## Gerador de assinaturas
 
@@ -26,7 +26,7 @@ Configuração real reconsultada pela API do GitHub Pages em **23/11/2026**:
 
 - Origem de publicação: branch **`master`**, diretório **`/` (raiz)**.
 - Publicação a partir de branch (`build_type: legacy`); não há workflow adicional de deploy criado neste projeto.
-- HTTPS habilitado, sem domínio personalizado. O [deploy de 30/11/2026](https://github.com/johanngf/gf_ferramentas_internas/actions/runs/46429088941) foi aprovado para o commit `897565cc35a70cdaca937e7464c9e65209dcc8fd`. A atualização do botão de download segue em revisão local.
+- HTTPS habilitado, sem domínio personalizado. O [deploy de 01/12/2026](https://github.com/johanngf/gf_ferramentas_internas/actions/runs/46656117205) publicou o portal da v0.3.0 no commit `1c53ea3ccd9a07f6f0f8a61f171f4b2c90ea30f4`. A v0.4.4 já está disponível na release do plugin. A atualização da página de Governança será publicada pelo fluxo de PR para `master`.
 
 O site utiliza HTML, CSS e JavaScript estáticos, sem processo de build da aplicação. O arquivo `.nojekyll` é preservado para servir o conteúdo sem processamento Jekyll. Node e npm são utilizados somente nas ferramentas locais de lint e formatação.
 
@@ -112,11 +112,20 @@ Na implantação dessas ferramentas, `npm run check` passou sem erros. Uma verif
 
 ### Publicação existente
 
-A hospedagem efetiva é GitHub Pages, com origem na raiz de `master`, conforme a configuração verificada na seção de implantação. A navegação em diretórios (`/assinaturas/` e `/governanca/`) é relativa à raiz publicada do repositório. Esta revisão permanece em branch local própria e não altera a publicação nem a configuração de hospedagem.
+A hospedagem efetiva é GitHub Pages, com origem na raiz de `master`, conforme a configuração verificada na seção de implantação. A navegação em diretórios (`/assinaturas/` e `/governanca/`) é relativa à raiz publicada do repositório. A publicação de alterações segue por pull request para `master`.
 
-### Distribuição atual — Plugin v0.3.0 / Skill v1.2.0
+### Distribuição atual — Plugin v0.4.4 / Skill v1.3.4
 
-A versão estável foi publicada em 30/11/2026 como release pública e imutável. A revisão do portal aponta diretamente para o ZIP original autorizado para distribuição pública. O uso permanece institucional, com direitos reservados.
+A [release v0.4.4](https://github.com/johanngf/plugin_governanca_documental/releases/tag/v0.4.4) foi publicada em 02/12/2026 como estável, pública e imutável, com uso institucional e direitos reservados.
+
+- [ZIP instalável v0.4.4](https://github.com/johanngf/plugin_governanca_documental/releases/download/v0.4.4/Governanca_Documental_Plugin_Importavel_v0.4.4.zip) · 481.425 bytes · SHA-256 `3b7d9fb31ab358b8687cb7a3d71a8eca660bb09a4dabcd836bd9128fa4ef787f`.
+- [Executor auxiliar v0.4.3](https://github.com/johanngf/plugin_governanca_documental/releases/download/v0.4.4/Governanca_Documental_Executor_0.4.3.py) · 47.695 bytes · SHA-256 `1cd351d295940d32fbc7cc6f0ca8a2d5ce42957440377273f78998226ab09a71`. É opcional e pode ser anexado às fontes do Projeto quando a plataforma permitir. Uma cópia íntegra da mesma versão pode ser reutilizada.
+- A tag anotada `v0.4.4` aponta para `7511ad2d7f963b1d2eff936579723a8c82155aff`. O [CI pós-merge](https://github.com/johanngf/plugin_governanca_documental/actions/runs/46915315746) aprovou cinco verificadores e 209 testes, com um teste ignorado por ausência de amostra externa.
+- A arquitetura, a evolução técnica e normativa e os limites de evidência, incluindo o registro de O-07, estão no [README corrente](https://github.com/johanngf/plugin_governanca_documental#readme), no [CHANGELOG](https://github.com/johanngf/plugin_governanca_documental/blob/main/CHANGELOG.md), nas [notas da release](https://github.com/johanngf/plugin_governanca_documental/releases/tag/v0.4.4) e na [referência versionada](https://github.com/johanngf/plugin_governanca_documental/blob/v0.4.4/README.md).
+
+### Histórico — distribuição do Plugin v0.3.0 / Skill v1.2.0
+
+A versão estável foi publicada em 30/11/2026 como release pública e imutável. O portal da época apontava diretamente para o ZIP original autorizado para distribuição pública. O uso permanece institucional, com direitos reservados.
 
 - [Release oficial](https://github.com/johanngf/plugin_governanca_documental/releases/tag/v0.3.0), [download do ZIP original](https://github.com/johanngf/plugin_governanca_documental/releases/download/v0.3.0/Governanca_Documental_Plugin_Importavel_v0.3.0_ESTAVEL.zip), [documentação corrente](https://github.com/johanngf/plugin_governanca_documental#readme) e [referência versionada](https://github.com/johanngf/plugin_governanca_documental/blob/v0.3.0/README.md).
 - Pacote `Governanca_Documental_Plugin_Importavel_v0.3.0_ESTAVEL.zip`, com 398.476 bytes e SHA-256 `d8b4811e733b8f45e0ac9acd5736d4beffa7d412c4d25d5b0eeae8976e9af8f2`. O [inventário versionado](https://github.com/johanngf/plugin_governanca_documental/blob/v0.3.0/tests/source_0.3.0.json) registra os 41 arquivos.
