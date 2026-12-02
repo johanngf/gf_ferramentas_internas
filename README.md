@@ -161,7 +161,7 @@ A auditoria OOXML é parcial; a execução portátil depende de leitura íntegra
 
 ### Abertura dos links do portal
 
-Os links externos das três páginas, incluindo links de download quando disponíveis, usam `target="_blank"` e `rel="noopener noreferrer"`. O navegador pode iniciar o download diretamente. Os links entre páginas do portal, o link de salto para o conteúdo e outros fragmentos da mesma página permanecem na aba atual. Os links da assinatura gerada, inclusive os da prévia, seguem o comportamento do gerador e de seus formatos de cópia e exportação.
+Os links para baixar o plugin e o executor de Governança Documental usam a aba atual. Os demais links externos usam `target="_blank"` e `rel="noopener noreferrer"`. Os links entre páginas do portal, o link de salto para o conteúdo e outros fragmentos da mesma página permanecem na aba atual. Os links da assinatura gerada, inclusive os da prévia, seguem o comportamento do gerador e de seus formatos de cópia e exportação.
 
 ### Histórico — validação da atualização do portal para v0.2.2
 
