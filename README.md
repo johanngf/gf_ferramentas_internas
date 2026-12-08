@@ -3,7 +3,7 @@
 Portal estático em HTML, CSS e JavaScript puro, sem dependências de execução, backend, banco de dados ou processo de build. A entrada central oferece acesso a duas funcionalidades independentes:
 
 - **Assinaturas de e-mail:** gerador existente em `assinaturas/index.html`.
-- **Governança Documental:** distribuição do plugin v0.4.8 com a Skill v1.3.8 e orientações de instalação e uso em `/governanca/`.
+- **Governança Documental:** distribuição do plugin v0.4.9 com a Skill v1.3.9 e orientações de instalação e uso em `/governanca/`.
 
 ## Gerador de assinaturas
 
@@ -114,7 +114,16 @@ Na implantação dessas ferramentas, `npm run check` passou sem erros. Uma verif
 
 A hospedagem efetiva é GitHub Pages, com origem na raiz de `master`, conforme a configuração verificada na seção de implantação. A navegação em diretórios (`/assinaturas/` e `/governanca/`) é relativa à raiz publicada do repositório. A publicação de alterações segue por pull request para `master`.
 
-### Distribuição atual — Plugin v0.4.8 / Skill v1.3.8
+### Distribuição atual — Plugin v0.4.9 / Skill v1.3.9
+
+A [release v0.4.9](https://github.com/johanngf/plugin_governanca_documental/releases/tag/v0.4.9) foi publicada em 08/12/2026 como estável, pública e imutável, com uso institucional e direitos reservados.
+
+- [ZIP instalável v0.4.9](https://github.com/johanngf/plugin_governanca_documental/releases/download/v0.4.9/Governanca_Documental_Plugin_Importavel_v0.4.9.zip) · 530.580 bytes · SHA-256 `2d70095c94e4d70530b0352fcfacee3c8e080cccdf0b14128db343b756f14b0b`.
+- [Executor auxiliar v0.4.8](https://github.com/johanngf/plugin_governanca_documental/releases/download/v0.4.9/Governanca_Documental_Executor_0.4.8.py) · 56.847 bytes · SHA-256 `403a50ba907399bcb3b35f2b183ad4268578d5ea7c1f217feec29ffdcc67593a`. O auxiliar é opcional. Uma cópia íntegra da versão 0.4.8 pode ser reutilizada. Se utiliza um auxiliar mais antigo, substitua-o pelo arquivo desta release.
+- A tag anotada `v0.4.9` aponta para `e4924ac7de7164a8d98be80c707d66fc2442f8be`. Os dois downloads anônimos foram conferidos byte a byte. [CI pós-merge](https://github.com/johanngf/plugin_governanca_documental/actions/runs/48140361791)
+- Para orientação atual, consulte o [README corrente](https://github.com/johanngf/plugin_governanca_documental#readme). Os detalhes da integração estão no [README versionado](https://github.com/johanngf/plugin_governanca_documental/blob/v0.4.9/README.md) e no [changelog](https://github.com/johanngf/plugin_governanca_documental/blob/v0.4.9/CHANGELOG.md).
+
+### Histórico — distribuição do Plugin v0.4.8 / Skill v1.3.8
 
 A [release v0.4.8](https://github.com/johanngf/plugin_governanca_documental/releases/tag/v0.4.8) foi publicada em 08/12/2026 como estável, pública e imutável, com uso institucional e direitos reservados.
 
